@@ -5,8 +5,8 @@
   "type": "module",
   "description": "ProPR frontend - React (Vite) client for the Bug Assignment & Tracking System",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest"

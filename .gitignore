@@ -3,8 +3,6 @@ node_modules/
 */node_modules/
 
 # Environment
-.env
-.env.local
 .env.*.local
 !.env.example
 
@@ -27,9 +25,9 @@ coverage/
 # Editors / OS
 .DS_Store
 .idea/
-.vscode/
 *.swp
 
 # Misc
 .cache/
 *.pid
+config.bat

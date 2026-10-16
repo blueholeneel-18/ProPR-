@@ -5,8 +5,8 @@
   "description": "ProPR backend - Express REST API for the Bug Assignment & Tracking System",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "migrate": "node src/models/runMigrations.js",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
